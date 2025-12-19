@@ -1,0 +1,34 @@
+.text{
+    background-color: cadetblue;
+    border: 4px solid red;
+    border-radius: 25px;
+    text-align: center;
+}
+i{
+    color: darkmagenta;
+}
+.h2{
+    color: chartreuse;
+    background-color: rgb(151, 134, 39);
+    text-align: center;
+}
+.2 text{
+    color: chartreuse;
+    background-color: rgb(145, 125, 10);
+    text-align: center;
+}
+.li{
+    color: darkgreen;
+}
+.3 h2{
+    color: chartreuse;
+    background-color: rgb(119, 104, 15);
+    text-align: center;
+    
+}
+.text2{
+    "black" color="aliceblue"
+}
+.text3{
+    bgcolor="black" color="aliceblue"
+}
